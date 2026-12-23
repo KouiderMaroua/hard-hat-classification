@@ -13,6 +13,7 @@ Classifies cropped heads as "helmet" or "no helmet" using transfer learning (Mob
 | No helmet | 0.974 | 0.977 | 0.976 |
 
 Accuracy: 98.3%
+##Confusion matrix 
 ![Confusion matrix](confusion_matrix.png)
 ## Limitations
 The model needs an already cropped head and does not locate people in a full image. Helmet crops were downsampled to 2 per bare head. Not tested on petroleum sites.
